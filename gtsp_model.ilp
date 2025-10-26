@@ -1,0 +1,17 @@
+\ Model GTSP_DFJ_copy
+\ LP format - for model browsing. Use MPS format to capture full model detail.
+\ Signature: 0xeb54d6c5bc59087f
+Minimize
+ 
+Subject To
+ group_1: y[2] + y[3] + y[4] + y[5] + y[6] + y[7] = 1
+ group_2: y[8] + y[9] + y[10] + y[11] + y[12] + y[13] + y[14] + y[15]
+   + y[16] = 1
+ start_group: y[2] + y[3] + y[4] + y[5] + y[6] + y[7] + y[8] + y[9] + y[10]
+   + y[11] + y[12] + y[13] + y[14] + y[15] + y[16] + y[19] + y[20] + y[21]
+   + y[22] + y[23] = 1
+Bounds
+Binaries
+ y[2] y[3] y[4] y[5] y[6] y[7] y[8] y[9] y[10] y[11] y[12] y[13] y[14]
+ y[15] y[16] y[19] y[20] y[21] y[22] y[23]
+End

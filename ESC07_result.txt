@@ -1,0 +1,6 @@
+Optimal solution found! Objective value: 1729.79
+Selected cities: [0, 1, 7, 14, 18, 21, 25, 37]
+Path: [1, 2, 19, 38, 8, 26, 22, 15, 1]
+Calculated distance: 1729.79, Model objective: 1729.79
+Verification: PASSED
+Runtime: 108.68 seconds

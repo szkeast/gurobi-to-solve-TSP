@@ -1,0 +1,7 @@
+Optimal solution not found
+Time limit reached, best solution: 1390.67
+Best feasible solution: 1390.67
+Selected cities: [0, 1, 2, 11, 18, 28, 31, 35, 44, 50, 52, 59, 61]
+Path from best solution: [1, 19, 45, 53, 51, 36, 2, 29, 12, 60, 3, 32, 62, 1]
+Calculated distance: 1390.67, Model objective: 1390.67
+Runtime: 28801.02 seconds

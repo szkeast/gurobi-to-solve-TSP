@@ -1,0 +1,3 @@
+Optimal solution not found
+No feasible solution!
+Runtime: 26186.00 seconds

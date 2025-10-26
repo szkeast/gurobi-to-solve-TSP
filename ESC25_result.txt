@@ -1,0 +1,6 @@
+Optimal solution not found
+Best feasible solution: 1383.12
+Selected cities: [0, 6, 9, 14, 20, 24, 31, 34, 41, 50, 53, 59, 60, 62, 69, 78, 81, 88, 93, 98, 99, 107, 112, 120, 124, 125]
+Path from best solution: [1, 15, 51, 7, 63, 100, 42, 21, 60, 35, 70, 32, 82, 10, 54, 99, 25, 61, 79, 108, 89, 125, 126, 94, 113, 121, 1]
+Calculated distance: 1383.12, Model objective: 1383.12
+Runtime: 10014.86 seconds
