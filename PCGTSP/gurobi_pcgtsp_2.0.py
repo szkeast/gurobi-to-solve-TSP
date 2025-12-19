@@ -2,6 +2,7 @@ import gurobipy as gp
 from gurobipy import GRB
 import numpy as np
 import time  # 添加时间模块
+import sys
 
 def read_distance_matrix(path):
     with open(path, 'r') as f:
@@ -130,11 +131,23 @@ def extract_precedence_constraints(dist_matrix, groups):
     return transitive_edges, group_index
 
 def main():
-    # Read data
-    path = 'br17.10'  # Change to your file prefix
-    dist_matrix, groups, start_group_id = read_file(f"{path}.txt")
+    # Read data (instance name can be provided as first command-line arg)
+    if len(sys.argv) > 1:
+        path = sys.argv[1]
+    else:
+        path = 'rbg378a'  # default instance prefix
+    form_path = f"PCGTSP-instances/{path}.pcgtsp"
+    dist_matrix, groups, start_group_id = read_file(form_path)
+
+    # Optional: second command-line arg can specify number of threads for Gurobi
+    threads_arg = None
+    if len(sys.argv) > 2:
+        try:
+            threads_arg = int(sys.argv[2])
+        except Exception:
+            threads_arg = None
     
-    result_path = f"{path}_result.txt"
+    result_path = f"PCGTSP-results/{path}_result.txt"
     
     # 记录开始时间
     start_time = time.time()
@@ -147,6 +160,13 @@ def main():
     
     # Create model
     model = gp.Model('PCGTSP')
+
+    # 如果命令行传入线程数，在这里设置（每个进程的Threads）
+    if threads_arg is not None:
+        try:
+            model.Params.Threads = int(threads_arg)
+        except Exception:
+            pass
     
     # Decision variables
     # Directed edge variables
@@ -216,9 +236,119 @@ def main():
                 )
             
     # Solve the model
-    model.Params.TimeLimit = 3600*12  # 50 minutes time limit
+    model.Params.TimeLimit = 14400
     model.Params.OutputFlag = 1  # Show solving process
-    model.optimize()
+
+    # 辅助：同时打印并将回调消息追加到结果文件
+    def log_and_save(msg):
+        try:
+            print(msg)
+        except Exception:
+            pass
+        try:
+            with open(result_path, 'a', encoding='utf-8') as rf:
+                rf.write(msg + '\n')
+        except Exception:
+            pass
+
+    # 回调：打印优化过程（节流为每 5 秒打印一次），以及新可行解时立刻打印
+    def progress_callback(model_cb, where):
+        try:
+            if where == gp.GRB.Callback.MIP:
+                # 某些 Gurobi 版本可能没有部分回调常量，使用 hasattr 安全读取并在必要时计算 gap
+                nodecnt = model_cb.cbGet(gp.GRB.Callback.MIP_NODCNT) if hasattr(gp.GRB.Callback, 'MIP_NODCNT') else 0
+                objbst = model_cb.cbGet(gp.GRB.Callback.MIP_OBJBST) if hasattr(gp.GRB.Callback, 'MIP_OBJBST') else float('nan')
+                objbnd = model_cb.cbGet(gp.GRB.Callback.MIP_OBJBND) if hasattr(gp.GRB.Callback, 'MIP_OBJBND') else float('nan')
+
+                # gap 可能不存在，若不存在则尝试根据 objbst 和 objbnd 计算
+                if hasattr(gp.GRB.Callback, 'MIP_GAP'):
+                    try:
+                        gap = model_cb.cbGet(gp.GRB.Callback.MIP_GAP)
+                    except Exception:
+                        gap = float('nan')
+                else:
+                    try:
+                        if (not np.isnan(objbst)) and (not np.isnan(objbnd)) and (not np.isinf(objbst)) and (not np.isinf(objbnd)) and abs(objbst) > 1e-12:
+                            gap = abs(objbst - objbnd) / abs(objbst)
+                        else:
+                            gap = float('nan')
+                    except Exception:
+                        gap = float('nan')
+
+                # 兼容不同名称的解计数常量（MIP_SOL_CNT / MIP_SOLCNT）
+                if hasattr(gp.GRB.Callback, 'MIP_SOL_CNT'):
+                    solcnt = model_cb.cbGet(gp.GRB.Callback.MIP_SOL_CNT)
+                elif hasattr(gp.GRB.Callback, 'MIP_SOLCNT'):
+                    solcnt = model_cb.cbGet(gp.GRB.Callback.MIP_SOLCNT)
+                else:
+                    solcnt = 0
+
+                runtime_cb = model_cb.cbGet(gp.GRB.Callback.RUNTIME) if hasattr(gp.GRB.Callback, 'RUNTIME') else 0.0
+
+                last = getattr(model_cb, '_last_cb_print', 0.0)
+                # 每隔 5 秒打印一次整体状态，避免过于冗余
+                if runtime_cb - last >= 5.0:
+                    model_cb._last_cb_print = runtime_cb
+                    # 用 safe 格式化避免 NaN 导致异常
+                    best_str = f"{objbst:.2f}" if (not np.isnan(objbst) and not np.isinf(objbst)) else "NaN"
+                    bound_str = f"{objbnd:.2f}" if (not np.isnan(objbnd) and not np.isinf(objbnd)) else "NaN"
+                    gap_str = f"{gap:.6f}" if (not np.isnan(gap) and not np.isinf(gap)) else "NaN"
+                    # 保存最近一次进度到模型属性，便于求解结束后使用
+                    try:
+                        model_cb._last_progress = {
+                            'time': runtime_cb,
+                            'nodes': int(nodecnt),
+                            'best': objbst,
+                            'bound': objbnd,
+                            'gap': gap,
+                            'solutions': int(solcnt)
+                        }
+                    except Exception:
+                        pass
+                    log_and_save(f"[{runtime_cb:.1f}s] Nodes: {int(nodecnt)}, Best: {best_str}, Bound: {bound_str}, Gap: {gap_str}, Solutions: {int(solcnt)}")
+
+            elif where == gp.GRB.Callback.MIPSOL:
+                # 当找到新可行解时，立即输出该可行解的目标值和时间
+                try:
+                    obj = model_cb.cbGet(gp.GRB.Callback.MIPSOL_OBJ)
+                except Exception:
+                    obj = float('nan')
+                runtime_cb = model_cb.cbGet(gp.GRB.Callback.RUNTIME) if hasattr(gp.GRB.Callback, 'RUNTIME') else 0.0
+                nodecnt = model_cb.cbGet(gp.GRB.Callback.MIP_NODCNT) if hasattr(gp.GRB.Callback, 'MIP_NODCNT') else 0
+                if hasattr(gp.GRB.Callback, 'MIP_SOL_CNT'):
+                    solcnt = model_cb.cbGet(gp.GRB.Callback.MIP_SOL_CNT)
+                elif hasattr(gp.GRB.Callback, 'MIP_SOLCNT'):
+                    solcnt = model_cb.cbGet(gp.GRB.Callback.MIP_SOLCNT)
+                else:
+                    solcnt = 0
+                obj_str = f"{obj:.2f}" if (not np.isnan(obj) and not np.isinf(obj)) else "NaN"
+                try:
+                    # 当发现新可行解时，也把最新信息保存下来
+                    model_cb._last_progress = {
+                        'time': runtime_cb,
+                        'nodes': int(nodecnt),
+                        'best': obj,
+                        'bound': None,
+                        'gap': None,
+                        'solutions': int(solcnt)
+                    }
+                except Exception:
+                    pass
+                log_and_save(f"New incumbent: {obj_str} at {runtime_cb:.1f}s (Nodes: {int(nodecnt)}, Solutions: {int(solcnt)})")
+        except gp.GurobiError:
+            # 回调中容错：不要让回调异常中断求解
+            pass
+
+    # 确保模型统计为最新，然后打印基本信息
+    try:
+        model.update()
+        log_and_save(f"Starting optimization: groups={m}, cities={n}, vars={model.NumVars}, constrs={model.NumConstrs}")
+    except Exception:
+        pass
+
+    # 初始化回调相关属性并启动优化（使用回调以获取更细粒度过程输出）
+    model._last_cb_print = 0.0
+    model.optimize(progress_callback)
     
     # 记录结束时间
     end_time = time.time()
@@ -363,13 +493,43 @@ def main():
     
     # 添加运行时间信息
     result_content += f"Runtime: {runtime:.2f} seconds\n"
-    
+
+    # 如果回调保存了最后一次进度信息，则把它包含到最终输出中
+    last_prog = getattr(model, '_last_progress', None)
+    if last_prog is not None:
+        try:
+            best = last_prog.get('best', None)
+            bound = last_prog.get('bound', None)
+            gap = last_prog.get('gap', None)
+            nodes = last_prog.get('nodes', None)
+            sols = last_prog.get('solutions', None)
+            trec = last_prog.get('time', None)
+
+            result_content += "\nLast callback progress:\n"
+            if best is not None and not (isinstance(best, float) and np.isnan(best)):
+                result_content += f"  Best (incumbent): {best:.6f}\n"
+            else:
+                result_content += f"  Best (incumbent): NaN\n"
+            if bound is not None and not (isinstance(bound, float) and np.isnan(bound)):
+                result_content += f"  Bound: {bound:.6f}\n"
+            else:
+                result_content += f"  Bound: NaN\n"
+            if gap is not None and not (isinstance(gap, float) and np.isnan(gap)):
+                result_content += f"  Gap: {gap:.6f}\n"
+            else:
+                result_content += f"  Gap: NaN\n"
+            result_content += f"  Nodes: {nodes}\n"
+            result_content += f"  Solutions found: {sols}\n"
+            result_content += f"  Progress recorded at: {trec} seconds\n"
+        except Exception:
+            pass
+
     # 打印结果到控制台
     print(result_content)
-    
-    # 将结果写入文件
-    with open(result_path, 'w') as f:
-        f.write(result_content)
+
+    # 将结果追加写入文件（保留回调期间已追加的日志）
+    with open(result_path, 'a', encoding='utf-8') as f:
+        f.write('\n' + result_content)
     print(f"Results saved to: {result_path}")
 
 if __name__ == '__main__':

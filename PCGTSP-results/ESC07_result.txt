@@ -3,4 +3,46 @@ Selected cities: [0, 1, 7, 14, 18, 21, 25, 37]
 Path: [1, 2, 19, 38, 8, 26, 22, 15, 1]
 Calculated distance: 1729.79, Model objective: 1729.79
 Verification: PASSED
-Runtime: 108.68 seconds
+Runtime: 119.01 seconds
+Starting optimization: groups=8, cities=39, vars=1599, constrs=1732
+[5.0s] Nodes: 4244, Best: 1738.25, Bound: 1097.86, Gap: 0.368410, Solutions: 8
+[10.0s] Nodes: 10200, Best: 1738.25, Bound: 1189.33, Gap: 0.315788, Solutions: 8
+[15.2s] Nodes: 13083, Best: 1738.25, Bound: 1219.43, Gap: 0.298473, Solutions: 8
+[20.5s] Nodes: 18215, Best: 1738.25, Bound: 1245.60, Gap: 0.283416, Solutions: 8
+[32.7s] Nodes: 23099, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[37.7s] Nodes: 23122, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[42.8s] Nodes: 24310, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[48.2s] Nodes: 27043, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[53.4s] Nodes: 29350, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[58.4s] Nodes: 33583, Best: 1738.25, Bound: 1263.06, Gap: 0.273370, Solutions: 8
+[63.5s] Nodes: 38894, Best: 1738.25, Bound: 1274.42, Gap: 0.266834, Solutions: 8
+[68.6s] Nodes: 45030, Best: 1738.25, Bound: 1299.30, Gap: 0.252521, Solutions: 8
+[73.6s] Nodes: 48411, Best: 1738.25, Bound: 1315.95, Gap: 0.242945, Solutions: 8
+[78.9s] Nodes: 53344, Best: 1738.25, Bound: 1345.62, Gap: 0.225875, Solutions: 8
+[83.9s] Nodes: 56307, Best: 1738.25, Bound: 1362.54, Gap: 0.216140, Solutions: 8
+[89.5s] Nodes: 59631, Best: 1738.25, Bound: 1379.90, Gap: 0.206152, Solutions: 8
+[94.7s] Nodes: 63446, Best: 1738.25, Bound: 1404.11, Gap: 0.192225, Solutions: 8
+[100.3s] Nodes: 67918, Best: 1738.25, Bound: 1432.04, Gap: 0.176158, Solutions: 8
+[107.2s] Nodes: 71620, Best: 1738.25, Bound: 1462.06, Gap: 0.158887, Solutions: 8
+[112.4s] Nodes: 74365, Best: 1738.25, Bound: 1478.64, Gap: 0.149352, Solutions: 8
+[117.5s] Nodes: 77548, Best: 1729.79, Bound: 1492.71, Gap: 0.137060, Solutions: 10
+[122.9s] Nodes: 81256, Best: 1729.79, Bound: 1505.07, Gap: 0.129911, Solutions: 10
+[128.4s] Nodes: 85834, Best: 1729.79, Bound: 1524.12, Gap: 0.118899, Solutions: 10
+[133.5s] Nodes: 90381, Best: 1729.79, Bound: 1548.39, Gap: 0.104869, Solutions: 10
+[138.5s] Nodes: 95227, Best: 1729.79, Bound: 1582.70, Gap: 0.085036, Solutions: 10
+[143.7s] Nodes: 99691, Best: 1729.79, Bound: 1669.28, Gap: 0.034983, Solutions: 10
+
+Optimal solution found! Objective value: 1729.79
+Selected cities: [0, 1, 7, 14, 18, 21, 25, 37]
+Path: [1, 2, 19, 38, 8, 26, 22, 15, 1]
+Calculated distance: 1729.79, Model objective: 1729.79
+Verification: PASSED
+Runtime: 144.02 seconds
+
+Last callback progress:
+  Best (incumbent): 1729.793100
+  Bound: 1669.280400
+  Gap: 0.034983
+  Nodes: 99691
+  Solutions found: 10
+  Progress recorded at: 143.6949999332428 seconds

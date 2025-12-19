@@ -4,3 +4,231 @@ Selected cities: [0, 4, 5, 10, 14, 19, 20, 28, 33, 39, 43, 44, 48, 57, 60, 67, 7
 Path from best solution: [1, 273, 20, 119, 219, 72, 229, 132, 314, 196, 40, 239, 34, 210, 68, 296, 253, 29, 11, 246, 6, 145, 323, 102, 49, 179, 61, 15, 21, 203, 58, 339, 5, 122, 150, 44, 90, 268, 214, 329, 213, 156, 321, 283, 45, 266, 104, 101, 114, 162, 186, 84, 138, 81, 120, 178, 191, 288, 167, 204, 303, 260, 336, 349, 1]
 Calculated distance: 56.04, Model objective: 56.04
 Runtime: 15467.81 seconds
+Starting optimization: groups=64, cities=349, vars=122499, constrs=128480
+[15.3s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 0.00, Gap: 1.000000, Solutions: 0
+[104.4s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[173.6s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[187.2s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[220.3s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[246.0s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[251.3s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[269.3s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[274.4s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[284.9s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[297.1s] Nodes: 0, Best: 231.78, Bound: 44.15, Gap: 0.809537, Solutions: 1
+[391.3s] Nodes: 0, Best: 185.81, Bound: 44.15, Gap: 0.762413, Solutions: 4
+[401.1s] Nodes: 0, Best: 185.81, Bound: 44.15, Gap: 0.762413, Solutions: 4
+
+Optimal solution not found
+Best feasible solution: 173.05
+Selected cities: [0, 4, 5, 11, 12, 19, 20, 25, 38, 39, 43, 44, 48, 57, 60, 67, 71, 80, 83, 89, 93, 101, 103, 113, 117, 119, 120, 129, 140, 146, 151, 153, 161, 166, 177, 178, 185, 188, 191, 199, 203, 209, 212, 217, 223, 232, 237, 248, 252, 259, 266, 267, 274, 282, 283, 295, 301, 311, 314, 322, 329, 335, 338, 348]
+Path from best solution: [1, 213, 12, 94, 13, 20, 6, 121, 21, 154, 90, 192, 49, 296, 118, 26, 81, 44, 147, 339, 330, 210, 179, 253, 5, 40, 39, 102, 84, 68, 224, 162, 152, 249, 238, 58, 189, 268, 275, 72, 114, 284, 61, 323, 218, 200, 283, 45, 186, 267, 315, 233, 178, 167, 260, 302, 312, 349, 104, 204, 120, 336, 141, 130, 1]
+Calculated distance: 173.05, Model objective: 173.05
+Runtime: 489.72 seconds
+
+Last callback progress:
+  Best (incumbent): 185.807821
+  Bound: 44.145540
+  Gap: 0.762413
+  Nodes: 0
+  Solutions found: 4
+  Progress recorded at: 401.1089999675751 seconds
+Starting optimization: groups=64, cities=349, vars=122499, constrs=128480
+[21.1s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 0.00, Gap: 1.000000, Solutions: 0
+[137.3s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[226.0s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[241.0s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[280.9s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[307.9s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.14, Gap: 1.000000, Solutions: 0
+[313.5s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[339.6s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[345.7s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[358.8s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[364.2s] Nodes: 0, Best: 10000000000000000159028911097599180468360808563945281389781327557747838772170381060813469985856815104.00, Bound: 44.15, Gap: 1.000000, Solutions: 0
+[379.0s] Nodes: 0, Best: 231.78, Bound: 44.15, Gap: 0.809537, Solutions: 1
+[491.5s] Nodes: 0, Best: 185.81, Bound: 44.15, Gap: 0.762413, Solutions: 4
+[501.4s] Nodes: 0, Best: 185.81, Bound: 44.15, Gap: 0.762413, Solutions: 4
+[639.3s] Nodes: 0, Best: 155.81, Bound: 44.15, Gap: 0.716678, Solutions: 9
+[653.4s] Nodes: 0, Best: 155.81, Bound: 44.15, Gap: 0.716678, Solutions: 9
+[659.8s] Nodes: 0, Best: 155.81, Bound: 44.15, Gap: 0.716678, Solutions: 9
+[780.3s] Nodes: 0, Best: 155.81, Bound: 44.15, Gap: 0.716673, Solutions: 9
+[787.9s] Nodes: 0, Best: 155.81, Bound: 44.15, Gap: 0.716673, Solutions: 9
+[798.5s] Nodes: 1, Best: 155.81, Bound: 44.15, Gap: 0.716673, Solutions: 9
+[812.4s] Nodes: 3, Best: 155.81, Bound: 44.15, Gap: 0.716673, Solutions: 9
+[819.1s] Nodes: 7, Best: 155.81, Bound: 44.15, Gap: 0.716665, Solutions: 9
+[836.0s] Nodes: 12, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[846.0s] Nodes: 24, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[855.9s] Nodes: 32, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[867.2s] Nodes: 38, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[881.3s] Nodes: 47, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[891.2s] Nodes: 60, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[904.7s] Nodes: 70, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[918.5s] Nodes: 84, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[935.4s] Nodes: 96, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[953.5s] Nodes: 109, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[965.7s] Nodes: 122, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[990.2s] Nodes: 137, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[1038.4s] Nodes: 142, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[1051.3s] Nodes: 147, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[1080.1s] Nodes: 152, Best: 155.81, Bound: 44.15, Gap: 0.716663, Solutions: 9
+[1095.1s] Nodes: 157, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1112.0s] Nodes: 171, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1125.0s] Nodes: 186, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1139.6s] Nodes: 202, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1155.2s] Nodes: 217, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1169.1s] Nodes: 233, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1180.3s] Nodes: 249, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1198.8s] Nodes: 264, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1206.3s] Nodes: 265, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1222.3s] Nodes: 287, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1234.4s] Nodes: 315, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1252.9s] Nodes: 337, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1268.6s] Nodes: 371, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1284.6s] Nodes: 422, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1289.7s] Nodes: 423, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1307.6s] Nodes: 472, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1323.4s] Nodes: 532, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1345.4s] Nodes: 591, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1360.7s] Nodes: 658, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1379.0s] Nodes: 758, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1396.1s] Nodes: 883, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1409.2s] Nodes: 1032, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1438.9s] Nodes: 1200, Best: 131.35, Bound: 44.15, Gap: 0.663887, Solutions: 12
+[1471.4s] Nodes: 1206, Best: 110.64, Bound: 44.15, Gap: 0.600990, Solutions: 14
+[1493.2s] Nodes: 1213, Best: 95.38, Bound: 44.15, Gap: 0.537151, Solutions: 15
+[1513.6s] Nodes: 1358, Best: 95.38, Bound: 44.15, Gap: 0.537140, Solutions: 15
+[1533.6s] Nodes: 1429, Best: 95.38, Bound: 44.15, Gap: 0.537140, Solutions: 15
+[1550.3s] Nodes: 1482, Best: 95.38, Bound: 44.15, Gap: 0.537140, Solutions: 15
+[1582.5s] Nodes: 1553, Best: 95.38, Bound: 44.15, Gap: 0.537140, Solutions: 15
+[1603.0s] Nodes: 1558, Best: 95.36, Bound: 44.15, Gap: 0.537004, Solutions: 16
+[1623.4s] Nodes: 1632, Best: 95.36, Bound: 44.15, Gap: 0.537004, Solutions: 16
+[1636.9s] Nodes: 1657, Best: 95.36, Bound: 44.15, Gap: 0.537001, Solutions: 16
+[2050.4s] Nodes: 1675, Best: 95.36, Bound: 44.15, Gap: 0.537001, Solutions: 16
+[2090.4s] Nodes: 1676, Best: 95.36, Bound: 44.15, Gap: 0.537001, Solutions: 16
+[2168.5s] Nodes: 1676, Best: 95.36, Bound: 44.15, Gap: 0.537001, Solutions: 16
+[2392.1s] Nodes: 1677, Best: 77.02, Bound: 44.15, Gap: 0.426780, Solutions: 24
+[2499.1s] Nodes: 1677, Best: 77.02, Bound: 44.15, Gap: 0.426780, Solutions: 24
+[2819.8s] Nodes: 1678, Best: 76.79, Bound: 44.15, Gap: 0.425027, Solutions: 27
+[2935.5s] Nodes: 1678, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3002.6s] Nodes: 1679, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3102.3s] Nodes: 1679, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3184.3s] Nodes: 1680, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3210.0s] Nodes: 1680, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3296.0s] Nodes: 1681, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3380.2s] Nodes: 1681, Best: 76.00, Bound: 44.15, Gap: 0.419100, Solutions: 28
+[3478.4s] Nodes: 1682, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3554.9s] Nodes: 1682, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3619.5s] Nodes: 1683, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3694.0s] Nodes: 1684, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3780.7s] Nodes: 1684, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3798.3s] Nodes: 1685, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3879.6s] Nodes: 1686, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[3979.7s] Nodes: 1686, Best: 75.76, Bound: 44.15, Gap: 0.417231, Solutions: 29
+[4165.7s] Nodes: 1687, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4197.3s] Nodes: 1687, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4243.8s] Nodes: 1688, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4273.7s] Nodes: 1688, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4327.9s] Nodes: 1689, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4357.2s] Nodes: 1689, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4363.6s] Nodes: 1690, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4842.8s] Nodes: 1691, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4918.7s] Nodes: 1691, Best: 75.61, Bound: 44.15, Gap: 0.416117, Solutions: 30
+[4947.6s] Nodes: 1692, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[4968.7s] Nodes: 1694, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[4988.6s] Nodes: 1698, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[5034.3s] Nodes: 1703, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[5075.9s] Nodes: 1719, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[5161.3s] Nodes: 1724, Best: 66.03, Bound: 44.15, Gap: 0.331337, Solutions: 31
+[5204.2s] Nodes: 1729, Best: 65.88, Bound: 44.15, Gap: 0.329834, Solutions: 33
+[5251.0s] Nodes: 1737, Best: 65.88, Bound: 44.15, Gap: 0.329834, Solutions: 33
+[5285.3s] Nodes: 1746, Best: 65.88, Bound: 44.15, Gap: 0.329834, Solutions: 33
+[5353.8s] Nodes: 1754, Best: 65.88, Bound: 44.15, Gap: 0.329834, Solutions: 33
+[5407.6s] Nodes: 1759, Best: 63.28, Bound: 44.15, Gap: 0.302283, Solutions: 35
+[5481.9s] Nodes: 1768, Best: 63.28, Bound: 44.15, Gap: 0.302283, Solutions: 35
+[5597.4s] Nodes: 1785, Best: 63.28, Bound: 44.15, Gap: 0.302283, Solutions: 35
+[5685.1s] Nodes: 1790, Best: 63.23, Bound: 44.15, Gap: 0.301743, Solutions: 36
+[5769.6s] Nodes: 1795, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[5840.1s] Nodes: 1814, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[5896.9s] Nodes: 1832, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[5972.0s] Nodes: 1848, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[6042.6s] Nodes: 1867, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[6101.8s] Nodes: 1892, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[6165.0s] Nodes: 1916, Best: 60.55, Bound: 44.15, Gap: 0.270861, Solutions: 37
+[6213.2s] Nodes: 1921, Best: 57.38, Bound: 44.15, Gap: 0.230547, Solutions: 39
+[6315.0s] Nodes: 1937, Best: 57.38, Bound: 44.15, Gap: 0.230547, Solutions: 39
+[6370.6s] Nodes: 1942, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6429.0s] Nodes: 1959, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6491.7s] Nodes: 1979, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6550.9s] Nodes: 1998, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6623.0s] Nodes: 2018, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6682.0s] Nodes: 2041, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6805.2s] Nodes: 2072, Best: 57.23, Bound: 44.15, Gap: 0.228602, Solutions: 41
+[6873.2s] Nodes: 2077, Best: 55.39, Bound: 44.15, Gap: 0.202912, Solutions: 44
+[6955.1s] Nodes: 2103, Best: 55.39, Bound: 44.15, Gap: 0.202912, Solutions: 44
+[7055.8s] Nodes: 2134, Best: 55.39, Bound: 44.15, Gap: 0.202912, Solutions: 44
+[7209.9s] Nodes: 2171, Best: 55.39, Bound: 44.15, Gap: 0.202912, Solutions: 44
+[7312.4s] Nodes: 2176, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7412.8s] Nodes: 2213, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7498.1s] Nodes: 2266, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7591.8s] Nodes: 2325, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7674.5s] Nodes: 2394, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7764.1s] Nodes: 2454, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7837.8s] Nodes: 2536, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[7937.7s] Nodes: 2615, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[8084.1s] Nodes: 2699, Best: 55.38, Bound: 44.15, Gap: 0.202848, Solutions: 45
+[8216.0s] Nodes: 2717, Best: 55.24, Bound: 44.15, Gap: 0.200758, Solutions: 46
+[8314.7s] Nodes: 2722, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8410.4s] Nodes: 2802, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8506.1s] Nodes: 2916, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8598.7s] Nodes: 3031, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8704.4s] Nodes: 3184, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8789.1s] Nodes: 3308, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[8923.3s] Nodes: 3500, Best: 55.17, Bound: 44.15, Gap: 0.199809, Solutions: 47
+[9060.3s] Nodes: 3505, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9183.2s] Nodes: 3703, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9293.5s] Nodes: 3934, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9416.4s] Nodes: 4231, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9507.9s] Nodes: 4422, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9668.5s] Nodes: 4561, Best: 55.15, Bound: 44.15, Gap: 0.199396, Solutions: 48
+[9822.4s] Nodes: 4598, Best: 54.78, Bound: 44.15, Gap: 0.194054, Solutions: 52
+[10029.9s] Nodes: 4603, Best: 54.55, Bound: 44.15, Gap: 0.190600, Solutions: 54
+[10143.7s] Nodes: 4608, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[10640.1s] Nodes: 4609, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[10772.2s] Nodes: 4780, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[10906.6s] Nodes: 5021, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[11041.2s] Nodes: 5328, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[11189.0s] Nodes: 5446, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[11367.5s] Nodes: 5599, Best: 54.16, Bound: 44.15, Gap: 0.184773, Solutions: 57
+[11519.7s] Nodes: 5604, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[11684.9s] Nodes: 5724, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[11825.1s] Nodes: 5850, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[11959.6s] Nodes: 6137, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[12103.4s] Nodes: 6312, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[12365.7s] Nodes: 6500, Best: 54.02, Bound: 44.15, Gap: 0.182749, Solutions: 58
+[12556.5s] Nodes: 6505, Best: 53.77, Bound: 44.15, Gap: 0.178890, Solutions: 61
+[12724.3s] Nodes: 6512, Best: 53.68, Bound: 44.15, Gap: 0.177587, Solutions: 63
+[12920.9s] Nodes: 6683, Best: 53.68, Bound: 44.15, Gap: 0.177587, Solutions: 63
+[13141.7s] Nodes: 6858, Best: 53.68, Bound: 44.15, Gap: 0.177587, Solutions: 63
+[13292.8s] Nodes: 6998, Best: 53.67, Bound: 44.15, Gap: 0.177392, Solutions: 64
+[13430.2s] Nodes: 7223, Best: 53.67, Bound: 44.15, Gap: 0.177392, Solutions: 64
+[13612.7s] Nodes: 7586, Best: 53.67, Bound: 44.15, Gap: 0.177392, Solutions: 64
+[13884.0s] Nodes: 8034, Best: 53.67, Bound: 44.15, Gap: 0.177392, Solutions: 64
+[14109.8s] Nodes: 8039, Best: 53.65, Bound: 44.15, Gap: 0.177110, Solutions: 65
+[14319.7s] Nodes: 8506, Best: 53.65, Bound: 44.15, Gap: 0.177110, Solutions: 65
+[14400.4s] Nodes: 9040, Best: 53.65, Bound: 44.15, Gap: 0.177110, Solutions: 65
+
+Optimal solution not found
+Time limit reached, best solution: 53.61
+Best feasible solution: 53.61
+Selected cities: [0, 2, 8, 11, 12, 19, 20, 28, 38, 42, 43, 44, 51, 54, 64, 69, 78, 80, 83, 92, 98, 101, 104, 109, 116, 119, 124, 132, 137, 145, 151, 155, 158, 169, 174, 178, 185, 188, 191, 202, 203, 207, 210, 215, 219, 233, 234, 247, 252, 259, 264, 268, 276, 282, 288, 295, 305, 309, 320, 325, 330, 335, 337, 341]
+Path from best solution: [1, 12, 179, 170, 146, 9, 39, 277, 21, 321, 331, 208, 3, 125, 70, 310, 29, 20, 338, 43, 93, 269, 156, 55, 44, 13, 203, 216, 102, 152, 189, 45, 248, 99, 235, 265, 186, 110, 52, 296, 192, 326, 79, 84, 138, 81, 159, 289, 65, 175, 133, 306, 204, 117, 105, 253, 220, 283, 336, 342, 260, 234, 120, 211, 1]
+Calculated distance: 53.61, Model objective: 53.61
+Runtime: 14410.63 seconds
+
+Last callback progress:
+  Best (incumbent): 53.651560
+  Bound: 44.149339
+  Gap: 0.177110
+  Nodes: 9040
+  Solutions found: 65
+  Progress recorded at: 14400.356000185013 seconds
